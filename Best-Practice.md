@@ -2,7 +2,7 @@
 
 * You should use Device Config when you want to store settings or something which can be changed by the user
 * Use the Device Status Info when you want to display a device state like the position, the current device mode or something like this
-* The Device Online State can't hold any information except a true or false for the only state
+* The Device Online State can't hold any information except a true or false for the online state
 
 ## Using different spaces in your application for devices
 
